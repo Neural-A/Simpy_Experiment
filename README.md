@@ -1,1 +1,3 @@
-# Simpy_Experiment
+Python Sympy Library.
+
+SCIENTIFIC CALCULATOR
